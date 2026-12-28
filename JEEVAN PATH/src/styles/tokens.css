@@ -1,0 +1,96 @@
+/* ==========================================================================
+   JEEVAN PATH AI — Design System Tokens
+   Warm, calm, trustworthy healthcare visual identity
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --color-bg-canvas: #fafaf7;       /* Warm white primary background */
+  --color-bg-surface: #ffffff;      /* Elevated card surface */
+  --color-bg-subtle: #f3f2ec;       /* Soft warm section fill */
+  --color-bg-muted: #ebe9e1;        /* Subtle divider/tint fill */
+
+  --color-brand-primary: #244b68;   /* Deep blue */
+  --color-brand-primary-hover: #1c3c54;
+  --color-brand-primary-soft: #eaf0f5;
+
+  --color-accent-sage: #8daa91;     /* Sage green */
+  --color-accent-sage-dark: #4f6f54;
+  --color-accent-sage-soft: #eef4ef;
+
+  --color-accent-coral: #e89a83;    /* Muted coral */
+  --color-accent-coral-dark: #9e533d;
+  --color-accent-coral-soft: #fdf2ee;
+
+  /* Ink & Neutrals */
+  --color-ink-primary: #252b30;     /* Deep text charcoal */
+  --color-ink-secondary: #4a535a;
+  --color-ink-muted: #747c80;       /* Refined muted grey */
+  --color-ink-inverse: #fafaf7;
+
+  /* Borders & Dividers */
+  --color-border-subtle: #e8eae6;   /* Refined light border */
+  --color-border-default: #d9ddd6;
+  --color-border-focus: #244b68;
+
+  /* Semantic Feedback */
+  --color-error-text: #a53f2b;
+  --color-error-bg: #fdf1ee;
+  --color-error-border: #eab7aa;
+  --color-success-text: #2f5e38;
+  --color-success-bg: #edf5ef;
+  --color-success-border: #bfd4c3;
+
+  /* Typography */
+  --font-display: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.25rem;      /* 20px */
+  --text-2xl: 1.5rem;      /* 24px */
+  --text-3xl: 2rem;        /* 32px */
+  --text-4xl: 2.625rem;    /* 42px */
+  --text-5xl: 3.25rem;     /* 52px */
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.3;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.72;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+
+  /* Consistent Rounded Corners (12-18px) */
+  --radius-sm: 12px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-pill: 9999px;
+
+  /* Restrained Shadows */
+  --shadow-xs: 0 1px 2px rgba(37, 43, 48, 0.04);
+  --shadow-sm: 0 4px 12px rgba(37, 43, 48, 0.05);
+  --shadow-md: 0 10px 28px rgba(36, 75, 104, 0.08);
+  --shadow-lg: 0 18px 42px rgba(36, 75, 104, 0.12);
+
+  /* Transitions */
+  --transition-fast: 160ms ease;
+  --transition-base: 220ms ease;
+
+  /* Layout */
+  --container-max: 1200px;
+  --header-height: 76px;
+}
